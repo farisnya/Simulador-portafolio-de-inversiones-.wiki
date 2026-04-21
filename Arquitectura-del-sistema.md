@@ -4,9 +4,6 @@ El simulador está diseñado bajo el paradigma de programación orientada a obje
 
 ## Componentes principales
 
-### Activo
-
-Clase base que define el comportamiento general de los activos financieros.
 
 ### Acción
 
